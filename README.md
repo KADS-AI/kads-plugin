@@ -17,7 +17,7 @@ In the Claude app, find Kads in the plugin directory and choose Install.
 In Claude Code, run one command:
 
 ```
-/plugin install kads --marketplace KREV-AI/kads-plugin
+/plugin install kads --marketplace KADS-AI/kads-plugin
 ```
 
 ## How to use it
