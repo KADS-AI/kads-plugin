@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kads": { "type": "http", "url": "https://app.kads.ai/api/mcp" }
+  }
+}

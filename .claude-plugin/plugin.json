@@ -1,0 +1,28 @@
+{
+  "name": "kads",
+  "displayName": "Kads",
+  "version": "1.0.0",
+  "description": "Read results and prepare, review and launch campaigns across twelve ad networks from one place. Every change is prepared for you to approve before it reaches a network.",
+  "author": {
+    "name": "Kads",
+    "email": "contact@kads.ai",
+    "url": "https://kads.ai"
+  },
+  "homepage": "https://kads.ai",
+  "repository": "https://github.com/modisulak/kads-plugin",
+  "license": "MIT",
+  "keywords": [
+    "advertising",
+    "marketing",
+    "meta-ads",
+    "google-ads",
+    "tiktok-ads",
+    "linkedin-ads",
+    "analytics"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://kads.ai/developers",
+  "supportUrl": "https://kads.ai/developers",
+  "privacyPolicyUrl": "https://kads.ai/privacy",
+  "termsOfServiceUrl": "https://kads.ai/terms"
+}

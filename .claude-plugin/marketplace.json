@@ -1,0 +1,14 @@
+{
+  "name": "kads",
+  "owner": { "name": "Kads", "email": "contact@kads.ai", "url": "https://kads.ai" },
+  "metadata": {
+    "description": "Kads for Claude: read results and prepare, review and launch ads across twelve ad networks."
+  },
+  "plugins": [
+    {
+      "name": "kads",
+      "source": "./",
+      "description": "Read results and prepare, review and launch campaigns across twelve ad networks from one place."
+    }
+  ]
+}
