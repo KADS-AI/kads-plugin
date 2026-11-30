@@ -1,14 +1,18 @@
 {
   "name": "kads",
-  "owner": { "name": "Kads", "email": "contact@kads.ai", "url": "https://kads.ai" },
+  "owner": {
+    "name": "KADS",
+    "email": "contact@kads.ai",
+    "url": "https://kads.ai"
+  },
   "metadata": {
-    "description": "Kads for Claude: read results and prepare, review and launch ads across twelve ad networks."
+    "description": "KADS for Claude: manage paid ads across 12 ad networks, with your approval on every change."
   },
   "plugins": [
     {
       "name": "kads",
       "source": "./",
-      "description": "Read results and prepare, review and launch campaigns across twelve ad networks from one place."
+      "description": "KADS MCP server for managing paid ads. Connects to KADS's hosted server, nothing to install, to pull results and draft campaign changes across 12 ad networks. Sign in to KADS when prompted."
     }
   ]
 }

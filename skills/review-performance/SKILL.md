@@ -1,9 +1,9 @@
 ---
 name: review-performance
-description: Use when someone asks how their ads are performing, wants an account audit, asks what to pause, scale or fix, or asks about search terms, audiences, automated rules or A/B tests in Kads. Covers reading results and proposing reviewed changes.
+description: Use when someone asks how their ads are performing, wants an account audit, asks what to pause, scale or fix, or asks about search terms, audiences, automated rules or A/B tests in KADS. Covers reading results and proposing reviewed changes.
 ---
 
-# Review performance with Kads
+# Review performance with KADS
 
 ## Read first
 
@@ -26,4 +26,4 @@ Give a short list of findings, each with the number that supports it and one rec
 | Set up a rule that watches spend, CPA or ROAS | `post_rules_preview` to see what it would match, then `post_rules` |
 | Test two versions against each other | `get_experiments_features`, then `post_experiments` |
 
-Every one of these prepares a change for review. Show the person the prepared operation and call `execute` only after they approve it. A rule created from a conversation never runs changes on its own; the owner turns that on in Kads.
+Every one of these prepares a change for review. Show the person the prepared operation and call `execute` only after they approve it. A rule created from a conversation never runs changes on its own; the owner turns that on in KADS.

@@ -1,10 +1,10 @@
 {
   "name": "kads",
-  "displayName": "Kads",
+  "displayName": "KADS",
   "version": "1.0.0",
-  "description": "Read results and prepare, review and launch campaigns across twelve ad networks from one place. Every change is prepared for you to approve before it reaches a network.",
+  "description": "KADS MCP server for managing paid ads. Connects to KADS's hosted server, nothing to install, to pull results and draft campaign changes across 12 ad networks. Sign in to KADS when prompted.",
   "author": {
-    "name": "Kads",
+    "name": "KADS",
     "email": "contact@kads.ai",
     "url": "https://kads.ai"
   },
