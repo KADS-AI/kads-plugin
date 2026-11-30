@@ -5,12 +5,12 @@ description: Use when someone has just connected Kads, asks what Kads can do, or
 
 # Get started with Kads
 
-Kads reads and changes advertising on the networks a person has connected in their Kads workspace: Meta, Google Ads, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, X, Amazon Ads, Apple Ads, Taboola and Outbrain.
+Kads reads and changes advertising on the networks a person has connected in their Kads workspace: Meta, Google Ads, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, X, Amazon Ads, Apple Ads, ChatGPT Ads and Outbrain.
 
 ## First steps
 
 1. Call `account` to list the ad accounts this connection can reach. Every other tool takes the `accountId` it returns.
-2. If no account comes back, the person needs to connect an ad network at https://app.kads.ai/advertising. Kads never asks for ad network passwords or tokens in a conversation.
+2. If no account comes back, the person needs to connect an ad network at https://app.kads.ai/integrations. Kads never asks for ad network passwords or tokens in a conversation.
 3. Call `capabilities` with a network to see what that network supports before building anything for it. `guide` returns the Kads guide for one network as markdown.
 
 ## How changes work

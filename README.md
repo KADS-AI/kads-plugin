@@ -1,6 +1,6 @@
 # Kads
 
-Kads connects Claude to your advertising accounts on Meta, Google Ads, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, X, Amazon Ads, Apple Ads, Taboola and Outbrain.
+Kads connects Claude to your advertising accounts on Meta, Google Ads, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, X, Amazon Ads, Apple Ads, ChatGPT Ads and Outbrain.
 
 ## What it does
 
@@ -26,7 +26,7 @@ In Claude Code, run one command:
 2. Sign in to your Kads account. Choose the workspace, and whether Claude may prepare changes or only read.
 3. Ask, for example: "How did my Meta campaigns do last week?" or "Build a LinkedIn lead generation campaign for our webinar with a 50 dollar daily budget."
 
-You need a Kads account with at least one ad network connected at https://app.kads.ai/advertising.
+You need a Kads account with at least one ad network connected at https://app.kads.ai/integrations.
 
 ## Skills
 
