@@ -1,7 +1,7 @@
 {
   "name": "kads",
   "displayName": "KADS",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "KADS MCP server for managing paid ads and researching competitor ads. Connects to KADS's hosted server, nothing to install, to pull results, draft campaign changes across 12 ad networks, and show competitors' ad images and videos in the chat. Sign in to KADS when prompted.",
   "author": {
     "name": "KADS",
@@ -20,7 +20,7 @@
     "linkedin-ads",
     "analytics"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://kads.ai/developers",
   "supportUrl": "https://kads.ai/support",
   "privacyPolicyUrl": "https://kads.ai/privacy",
