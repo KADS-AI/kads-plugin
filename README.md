@@ -9,6 +9,7 @@ It works across 12 ad networks: Meta, Google Ads, TikTok, LinkedIn, Pinterest, S
 - **Reporting.** Performance reports, ROAS, cost per result, search terms, and breakdowns by audience, placement and device.
 - **Building.** Draft a full campaign from a plain description, check it against the network's rules, estimate audience size and bids, and preview the ads before launch.
 - **Managing.** Edit campaigns, ad groups, ads and shared budgets, pause or activate them, add keywords and negative keywords, create audiences, update customer lists, run A/B tests and set automated rules.
+- **Researching competitors.** Search the ads other brands are running in KADS Discovery and see their images and videos in the chat. If a brand isn't there yet, Claude can ask KADS to add it.
 
 Every change Claude makes is prepared as a draft operation for you to review. New campaigns are created paused, and nothing reaches an ad network until you approve it.
 
@@ -30,12 +31,13 @@ In Claude Code, run one command:
    - "How did my Meta campaigns do over the last 7 days, and which ad sets are over my target cost per result?"
    - "Build a LinkedIn lead generation campaign for our webinar, 50 dollars a day, targeting marketing directors in the UK."
    - "Which search terms spent money without converting? Add the worst five as negative keywords."
+   - "Find the ads our biggest competitor is running on Meta and show me the creatives."
 
-You need a KADS account with at least one ad network connected at https://app.kads.ai/integrations.
+You need a KADS account with at least one ad network connected at https://app.kads.ai/integrations. Competitor research needs a plan with KADS Discovery.
 
 ## Skills
 
-- `get-started`: lists your ad accounts and explains how review and approval work.
+- `get-started`: lists your ad accounts, explains how review and approval work, and how to research competitor ads.
 - `launch-campaign`: builds, validates, previews and launches a campaign.
 - `review-performance`: reads results and proposes changes.
 
