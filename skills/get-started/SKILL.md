@@ -10,7 +10,7 @@ KADS reads and changes advertising on the networks a person has connected in the
 ## First steps
 
 1. Call `account` to list the accounts this connection can reach. Use its `accountId` for account operations.
-2. If no account comes back, the person needs to connect an ad network at https://app.kads.ai/integrations. KADS never asks for ad network passwords or tokens in a conversation.
+2. If no account comes back, the person needs to connect an ad network on the Integrations page in KADS settings. KADS never asks for ad network passwords or tokens in a conversation.
 3. Call `capabilities` with a network to see what that network supports before building anything for it. `guide` returns the KADS guide for one network as markdown.
 
 ## How changes work
