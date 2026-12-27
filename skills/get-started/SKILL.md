@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Use when someone has just connected KADS, asks what KADS can do, asks which ad accounts are available, or wants to see a competitor's ads. Lists their ad accounts, explains how changes are prepared, reviewed and approved before anything reaches an ad network, and how to research competitor ads in KADS Discovery.
+description: Use when someone has just connected KADS, asks what KADS can do, or asks which ad accounts are available. Lists their ad accounts, explains how changes are prepared, reviewed and approved before anything reaches an ad network, and what they can ask for next.
 ---
 
 # Get started with KADS
@@ -32,4 +32,14 @@ A connection that was authorised as read only can read and validate. It can't pr
 
 ## Researching competitor ads
 
-Use `discovery_search_brands` to find the advertiser by name or domain, then `discovery_search_ads` with its brand ID. Use `discovery_get_ad` for the full indexed copy and observations. Both ad tools show the ads to the person in the conversation with their pictures and videos, so say what matters about them instead of listing every ad again, and never say the creatives cannot be shown. Share the returned KADS links and last-seen dates. When a brand is not in Discovery, offer to ask for it and call `discovery_request_brand` with its website; a pending request is not a promise of ads. Discovery needs a workspace-wide connection and an eligible plan. Competitor spend, budgets and results are private account metrics.
+`discovery_search_brands` finds a brand in KADS Discovery, and `discovery_search_ads` shows its public ads in the conversation with their pictures and videos. Discovery needs a connection that covers the whole workspace and a plan that includes it. Competitor spend, budgets and results are private; Discovery doesn't hold them.
+
+## What to offer next
+
+Tell the person what they can ask for:
+
+- A health check across their accounts, or a weekly report.
+- Where spend is being wasted, and a search terms cleanup.
+- A new campaign, or edits to budgets, bids, audiences and ads that are running.
+- Audiences and customer lists, automated rules, and A/B tests.
+- Competitor ads: research a brand, take one competitor apart, or get creative ideas from what others run.

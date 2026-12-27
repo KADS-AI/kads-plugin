@@ -31,9 +31,20 @@ You need a KADS account with at least one ad network connected, on the Integrati
 
 ## Skills
 
-- `get-started`: lists your ad accounts, explains how review and approval work, and how to research competitor ads.
+- `get-started`: lists your ad accounts and explains how review and approval work.
 - `launch-campaign`: builds, validates, previews and launches a campaign.
+- `edit-campaigns`: changes budgets, bids, audiences and ads that are already running.
 - `review-performance`: reads results and proposes changes.
+- `account-health-check`: checks every account for anything that needs attention.
+- `weekly-report`: writes a report with the change from the period before.
+- `find-wasted-spend`: finds spend that buys nothing and proposes what to cut.
+- `search-terms-cleanup`: turns search terms into keywords and negative keywords.
+- `audience-builder`: creates audiences, customer lists and lookalikes.
+- `automated-rules`: sets up rules that watch spend, CPA and ROAS.
+- `ab-testing`: sets up A/B tests and reads their results.
+- `competitor-ad-research`: finds a brand's public ads and shows them in the chat.
+- `competitor-teardown`: takes one competitor's advertising apart.
+- `creative-ideas`: turns your results and competitors' ads into briefs.
 
 ## Data
 
